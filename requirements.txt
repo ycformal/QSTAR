@@ -1,0 +1,22 @@
+numpy>=1.26,<2.3
+pandas==2.2.3
+torch==2.7.0
+torchvision==0.22.0
+transformers==4.53.3
+accelerate>=1.0
+decord==0.6.0
+Pillow>=10
+tqdm
+scipy
+scikit-learn
+nltk
+opencv-python>=4.10
+timm
+einops
+sentencepiece
+protobuf
+av
+qwen-vl-utils>=0.0.10
+
+# VideoLLaMA3 and FlashAttention backends also need flash-attn built for the installed PyTorch and CUDA versions.
+# LLaVA-Video-Qwen2 requires the llava package from https://github.com/LLaVA-VL/LLaVA-NeXT.

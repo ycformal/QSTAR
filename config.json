@@ -1,0 +1,16 @@
+{
+  "tau": 1e-2,
+  "frames_per_iteration": 32,
+  "max_iterations": 5,
+  "seed": 42,
+  "important_layers": [44, 46, 48, 50, 52, 54, 56, 58, 60, 62],
+  "layers_per_forward": 10,
+  "eps": 1e-8,
+  "tam_max_new_tokens": 64,
+  "tam_max_answer_tokens_for_saliency": 64,
+  "tam_rgf_kernel": 3,
+  "qa_max_new_tokens": 64,
+  "gpr_length_scale_logspace": [-2, 0, 10],
+  "gpr_noise_logspace": [-5, -2, 4],
+  "subtitle_max_chars": 60000
+}
